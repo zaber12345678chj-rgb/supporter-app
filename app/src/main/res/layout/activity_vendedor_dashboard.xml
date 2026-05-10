@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Panel Vendedor"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#1E4DB7"/>
+
+
+
+        <Button
+            android:id="@+id/btnCrudProductos"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="CRUD Productos"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginTop="40dp"
+            android:backgroundTint="#1E4DB7"/>
+
+
+
+        <Button
+            android:id="@+id/btnPedidos"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Historial Pedidos"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#1E4DB7"/>
+
+
+
+        <Button
+            android:id="@+id/btnPerfilVendedor"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Perfil Vendedor"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#1E4DB7"/>
+
+    </LinearLayout>
+
+</ScrollView>

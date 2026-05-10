@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Proyecto_Aplicacion">
+        <activity
+            android:name=".disenos.MainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".disenos.HomeActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".disenos.inicio.LoginActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".disenos.inicio.Splash"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".disenos.inicio.RegisterActivity"
+            android:exported="false"/>
+        <activity
+            android:name=".disenos.inicio.StartActivity"
+            android:exported="false"/>
+        <activity
+            android:name=".disenos.ProductoDetalleActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".disenos.inicio.ForgotPasswordActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".disenos.CarritoActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".disenos.PagoActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".disenos.AdminDashboardActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".disenos.UsuariosAdminActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".disenos.ProductosAdminActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".disenos.VentasAdminActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".disenos.VendedorDashboardActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".disenos.CrudProductosActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".disenos.PedidosActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".disenos.PerfilVendedorActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>
