@@ -1,29 +1,99 @@
 package com.example.proyecto_aplicacion.disenos.fragments
 
-import android.content.Intent
 import android.os.Bundle
 import android.view.View
-import android.widget.Button
 import androidx.fragment.app.Fragment
+import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.recyclerview.widget.RecyclerView
 import com.example.proyecto_aplicacion.R
-import com.example.proyecto_aplicacion.disenos.ProductoDetalleActivity
+import com.example.proyecto_aplicacion.disenos.adapters.ProductoAdapter
+import com.google.firebase.firestore.FirebaseFirestore
 
-class CatalogoFragment : Fragment(R.layout.fragment_catalogo) {
+class CatalogoFragment :
+    Fragment(R.layout.fragment_catalogo) {
 
-    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
-        super.onViewCreated(view, savedInstanceState)
+    private lateinit var recyclerProductos:
+            RecyclerView
 
-        val btnProducto =
-            view.findViewById<Button>(R.id.btnVerProducto)
+    private lateinit var firestore:
+            FirebaseFirestore
 
-        btnProducto.setOnClickListener {
+    private lateinit var listaProductos:
+            ArrayList<HashMap<String, String>>
 
-            val intent =
-                Intent(requireContext(),
-                    ProductoDetalleActivity::class.java)
 
-            startActivity(intent)
 
-        }
+
+
+    override fun onViewCreated(
+        view: View,
+        savedInstanceState: Bundle?
+    ) {
+
+        super.onViewCreated(
+            view,
+            savedInstanceState
+        )
+
+
+
+        recyclerProductos =
+            view.findViewById(R.id.recyclerProductos)
+
+        firestore =
+            FirebaseFirestore.getInstance()
+
+        listaProductos =
+            ArrayList()
+
+
+
+
+
+
+        recyclerProductos.layoutManager =
+            LinearLayoutManager(requireContext())
+
+
+
+
+
+
+        firestore.collection("productos")
+
+            .get()
+
+            .addOnSuccessListener { result ->
+
+                listaProductos.clear()
+
+                for (document in result) {
+
+                    val producto =
+                        hashMapOf(
+
+                            "nombre" to
+                                    document.getString("nombre")
+                                        .toString(),
+
+                            "precio" to
+                                    document.getString("precio")
+                                        .toString()
+                        )
+
+                    listaProductos.add(producto)
+                }
+
+
+
+
+
+
+                val adapter =
+                    ProductoAdapter(listaProductos)
+
+                recyclerProductos.adapter =
+                    adapter
+            }
     }
 }

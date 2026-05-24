@@ -2,7 +2,8 @@
 
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -18,22 +19,94 @@
             android:textStyle="bold"
             android:textColor="#1E4DB7"/>
 
-        <Button
+        <EditText
+            android:id="@+id/etNombreProducto"
             android:layout_width="match_parent"
             android:layout_height="55dp"
-            android:text="Agregar Producto"
+            android:hint="Nombre producto"
             android:layout_marginTop="30dp"/>
 
-        <Button
+        <EditText
+            android:id="@+id/etPrecioProducto"
             android:layout_width="match_parent"
             android:layout_height="55dp"
-            android:text="Editar Producto"
+            android:hint="Precio"
+            android:inputType="number"
+            android:layout_marginTop="15dp"/>
+
+        <EditText
+            android:id="@+id/etDescripcionProducto"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:hint="Descripción"
+            android:gravity="top"
+            android:layout_marginTop="15dp"/>
+
+        <ImageView
+            android:id="@+id/imgProducto"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"
+            android:src="@drawable/logo"
+            android:scaleType="centerCrop"/>
+
+        <Button
+            android:id="@+id/btnSeleccionarImagen"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Seleccionar Imagen"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#9C27B0"
+            android:layout_marginTop="15dp"/>
+
+        <EditText
+            android:id="@+id/etIdProducto"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="ID Producto"
+            android:inputType="text"
             android:layout_marginTop="15dp"/>
 
         <Button
+            android:id="@+id/btnGuardarProducto"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Guardar Producto"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1E4DB7"
+            android:layout_marginTop="30dp"/>
+
+        <Button
+            android:id="@+id/btnBuscarProducto"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Buscar Producto"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#FF9800"
+            android:layout_marginTop="15dp"/>
+
+        <Button
+            android:id="@+id/btnActualizarProducto"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Actualizar Producto"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#4CAF50"
+            android:layout_marginTop="15dp"/>
+
+        <Button
+            android:id="@+id/btnEliminarProducto"
             android:layout_width="match_parent"
             android:layout_height="55dp"
             android:text="Eliminar Producto"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#F44336"
             android:layout_marginTop="15dp"/>
 
     </LinearLayout>

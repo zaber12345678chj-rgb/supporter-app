@@ -9,9 +9,12 @@ import com.example.proyecto_aplicacion.R
 class AdminDashboardActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
+
         super.onCreate(savedInstanceState)
 
         setContentView(R.layout.activity_admin_dashboard)
+
+
 
         val btnUsuarios =
             findViewById<Button>(R.id.btnUsuarios)
@@ -22,31 +25,51 @@ class AdminDashboardActivity : AppCompatActivity() {
         val btnVentas =
             findViewById<Button>(R.id.btnVentas)
 
+
+
+
+
         btnUsuarios.setOnClickListener {
 
             val intent =
-                Intent(this,
-                    UsuariosAdminActivity::class.java)
+                Intent(
+                    this,
+                    UsuariosAdminActivity::class.java
+                )
 
             startActivity(intent)
 
         }
+
+
+
+
+
 
         btnProductos.setOnClickListener {
 
             val intent =
-                Intent(this,
-                    ProductosAdminActivity::class.java)
+                Intent(
+                    this,
+                    CrudProductosActivity::class.java
+                )
 
             startActivity(intent)
 
         }
 
+
+
+
+
+
         btnVentas.setOnClickListener {
 
             val intent =
-                Intent(this,
-                    VentasAdminActivity::class.java)
+                Intent(
+                    this,
+                    VentasAdminActivity::class.java
+                )
 
             startActivity(intent)
 

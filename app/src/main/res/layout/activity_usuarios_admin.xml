@@ -2,7 +2,8 @@
 
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -18,23 +19,22 @@
             android:textStyle="bold"
             android:textColor="#1E4DB7"/>
 
-        <Button
+        <EditText
+            android:id="@+id/etUidUsuario"
             android:layout_width="match_parent"
             android:layout_height="55dp"
-            android:text="Crear Usuario"
+            android:hint="UID usuario"
             android:layout_marginTop="30dp"/>
 
         <Button
-            android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:text="Editar Usuario"
-            android:layout_marginTop="15dp"/>
-
-        <Button
+            android:id="@+id/btnEliminarUsuario"
             android:layout_width="match_parent"
             android:layout_height="55dp"
             android:text="Eliminar Usuario"
-            android:layout_marginTop="15dp"/>
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#D32F2F"
+            android:layout_marginTop="20dp"/>
 
     </LinearLayout>
 

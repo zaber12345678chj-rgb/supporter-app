@@ -3,7 +3,7 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#FFFFFF">
+    android:background="#F5F7FB">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -11,49 +11,244 @@
         android:orientation="vertical"
         android:padding="20dp">
 
+
+
+
+
+
+
+
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Panel Vendedor"
-            android:textSize="28sp"
+            android:text="Panel del Vendedor ⚽"
+            android:textSize="30sp"
             android:textStyle="bold"
             android:textColor="#1E4DB7"/>
 
 
 
-        <Button
-            android:id="@+id/btnCrudProductos"
+
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Gestiona tus productos y ventas."
+            android:textSize="16sp"
+            android:textColor="#666666"
+            android:layout_marginTop="8dp"/>
+
+
+
+
+
+
+
+        <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="60dp"
-            android:text="CRUD Productos"
-            android:textColor="#FFFFFF"
-            android:textStyle="bold"
-            android:layout_marginTop="40dp"
-            android:backgroundTint="#1E4DB7"/>
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="30dp">
 
 
 
-        <Button
-            android:id="@+id/btnPedidos"
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="120dp"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:background="#1E4DB7"
+                android:padding="15dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Productos"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="24"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:textSize="32sp"
+                    android:layout_marginTop="15dp"/>
+
+            </LinearLayout>
+
+
+
+
+
+
+            <Space
+                android:layout_width="15dp"
+                android:layout_height="match_parent"/>
+
+
+
+
+
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="120dp"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:background="#4CAF50"
+                android:padding="15dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ventas"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="12"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:textSize="32sp"
+                    android:layout_marginTop="15dp"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+
+
+
+
+
+
+        <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="60dp"
-            android:text="Historial Pedidos"
-            android:textColor="#FFFFFF"
-            android:textStyle="bold"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="20dp"
+            android:layout_marginTop="30dp">
+
+
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📦 Gestión Productos"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#1E4DB7"/>
+
+
+
+
+
+
+            <Button
+                android:id="@+id/btnCrudProductos"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="Administrar Productos"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="#1E4DB7"/>
+
+        </LinearLayout>
+
+
+
+
+
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="20dp"
+            android:layout_marginTop="20dp">
+
+
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🛒 Historial Pedidos"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#1E4DB7"/>
+
+
+
+
+
+
+            <Button
+                android:id="@+id/btnPedidos"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="Ver Pedidos"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="#1E4DB7"/>
+
+        </LinearLayout>
+
+
+
+
+
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="20dp"
             android:layout_marginTop="20dp"
-            android:backgroundTint="#1E4DB7"/>
+            android:layout_marginBottom="40dp">
 
 
 
-        <Button
-            android:id="@+id/btnPerfilVendedor"
-            android:layout_width="match_parent"
-            android:layout_height="60dp"
-            android:text="Perfil Vendedor"
-            android:textColor="#FFFFFF"
-            android:textStyle="bold"
-            android:layout_marginTop="20dp"
-            android:backgroundTint="#1E4DB7"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="👤 Perfil Vendedor"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#1E4DB7"/>
+
+
+
+
+
+
+            <Button
+                android:id="@+id/btnPerfilVendedor"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="Ver Perfil"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="#1E4DB7"/>
+
+        </LinearLayout>
 
     </LinearLayout>
 

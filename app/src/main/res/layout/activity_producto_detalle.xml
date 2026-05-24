@@ -11,8 +11,6 @@
         android:orientation="vertical"
         android:padding="20dp">
 
-
-
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -24,6 +22,7 @@
 
 
         <ImageView
+            android:id="@+id/imgDetalleProducto"
             android:layout_width="match_parent"
             android:layout_height="220dp"
             android:layout_marginTop="20dp"
@@ -32,9 +31,10 @@
 
 
         <TextView
+            android:id="@+id/txtNombreDetalle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Camiseta Deportiva"
+            android:text="Producto"
             android:textSize="24sp"
             android:textStyle="bold"
             android:layout_marginTop="20dp"/>
@@ -42,9 +42,10 @@
 
 
         <TextView
+            android:id="@+id/txtPrecioDetalle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="$ 40.000"
+            android:text="$0"
             android:textSize="20sp"
             android:textColor="#1E4DB7"
             android:layout_marginTop="10dp"/>
@@ -52,9 +53,10 @@
 
 
         <TextView
+            android:id="@+id/txtDescripcionDetalle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Producto deportivo de ejemplo para el proyecto SUPPORTER."
+            android:text="Descripción"
             android:textSize="16sp"
             android:layout_marginTop="20dp"/>
 

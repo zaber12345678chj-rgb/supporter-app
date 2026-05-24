@@ -11,40 +11,82 @@
         android:orientation="vertical"
         android:padding="20dp">
 
+
+
+
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Pasarela de Pago"
-            android:textSize="28sp"
+            android:textSize="30sp"
             android:textStyle="bold"
             android:textColor="#1E4DB7"/>
 
-        <Button
+
+
+
+
+
+        <EditText
+            android:id="@+id/etNombreTitular"
             android:layout_width="match_parent"
             android:layout_height="55dp"
-            android:text="Pagar con PSE"
+            android:hint="Nombre del titular"
             android:layout_marginTop="30dp"/>
 
-        <Button
+
+
+
+
+
+        <EditText
+            android:id="@+id/etNumeroTarjeta"
             android:layout_width="match_parent"
             android:layout_height="55dp"
-            android:text="Pagar con Nequi"
+            android:hint="Número de tarjeta"
+            android:inputType="number"
+            android:maxLength="16"
             android:layout_marginTop="15dp"/>
 
-        <Button
+
+
+
+
+
+        <EditText
+            android:id="@+id/etFecha"
             android:layout_width="match_parent"
             android:layout_height="55dp"
-            android:text="Tarjeta Crédito/Débito"
+            android:hint="Fecha vencimiento MM/AA"
             android:layout_marginTop="15dp"/>
+
+
+
+
+
+
+        <EditText
+            android:id="@+id/etCVV"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="CVV"
+            android:inputType="numberPassword"
+            android:maxLength="3"
+            android:layout_marginTop="15dp"/>
+
+
+
+
+
 
         <Button
             android:id="@+id/btnFinalizar"
             android:layout_width="match_parent"
             android:layout_height="55dp"
-            android:text="Finalizar Compra"
+            android:text="Confirmar Pago"
             android:textColor="#FFFFFF"
             android:textStyle="bold"
-            android:layout_marginTop="35dp"
+            android:layout_marginTop="40dp"
             android:backgroundTint="#1E4DB7"/>
 
     </LinearLayout>
